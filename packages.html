@@ -1,0 +1,1839 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+	<!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Packages | Kanakku - Invoice and Billing Management Admin Dashboard Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Kanakku is a Sales, Invoices & Accounts Admin template for Accountant or Companies/Offices with various features for all your needs. Try Demo and Buy Now.">
+	<meta name="keywords" content="admin, estimates, bootstrap, business, corporate, creative, management, minimal, modern, accounts, invoice, html5, responsive, CRM, Projects">
+	<meta name="author" content="Dreams Technologies">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+
+    <!-- Theme Script js -->
+    <script src="assets/js/theme-script.js"></script>
+
+    <!-- Bootstrap CSS -->
+	<link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+	<!-- Tabler Icon CSS -->
+	<link rel="stylesheet" href="assets/plugins/tabler-icons/tabler-icons.min.css">
+
+    <!-- Daterangepikcer CSS -->
+    <link rel="stylesheet" href="assets/plugins/daterangepicker/daterangepicker.css">
+
+    <!-- Fontawesome CSS -->
+    <link rel="stylesheet" href="assets/plugins/fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="assets/plugins/fontawesome/css/all.min.css">
+
+    <!-- Simplebar CSS -->
+    <link rel="stylesheet" href="assets/plugins/simplebar/simplebar.min.css">
+
+    <!-- Select2 CSS -->
+    <link rel="stylesheet" href="assets/plugins/select2/css/select2.min.css">
+
+    <!-- Datatable CSS -->
+    <link rel="stylesheet" href="assets/css/dataTables.bootstrap5.min.css">
+
+    <!-- Iconsax CSS -->
+    <link rel="stylesheet" href="assets/css/iconsax.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Begin Wrapper -->
+    <div class="main-wrapper">
+
+        <!-- Start Topbar  -->
+        <div class="header">
+            <div class="main-header">
+
+                <!-- Logo -->
+                <div class="header-left">
+                    <a href="index.html" class="logo">
+                        <img src="assets/img/logo.svg" alt="Logo">
+                    </a>
+                    <a href="index.html" class="dark-logo">
+                        <img src="assets/img/logo-white.svg" alt="Logo">
+                    </a>
+                </div>
+
+                <!-- Sidebar Menu Toggle Button -->
+                <a id="mobile_btn" class="mobile_btn" href="#sidebar">
+                    <span class="bar-icon">
+						<span></span>
+                    <span></span>
+                    <span></span>
+                    </span>
+                </a>
+
+                <div class="header-user">
+                    <div class="nav user-menu nav-list">
+                        <div class="me-auto d-flex align-items-center" id="header-search">
+
+                            <!-- Add -->
+                            <div class="dropdown me-3">
+                                <a class="btn btn-primary bg-gradient btn-xs btn-icon rounded-circle d-flex align-items-center justify-content-center" data-bs-toggle="dropdown" href="javascript:void(0);" role="button">
+                                    <i class="isax isax-add text-white"></i>
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-start p-2">
+                                    <li>
+                                        <a href="add-invoice.html" class="dropdown-item d-flex align-items-center">
+                                            <i class="isax isax-document-text-1 me-2"></i>Invoice
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="expenses.html" class="dropdown-item d-flex align-items-center">
+                                            <i class="isax isax-money-send me-2"></i>Expense
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="add-credit-notes.html" class="dropdown-item d-flex align-items-center">
+                                            <i class="isax isax-money-add me-2"></i>Credit Notes
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="add-debit-notes.html" class="dropdown-item d-flex align-items-center">
+                                            <i class="isax isax-money-recive me-2"></i>Debit Notes
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="add-purchases-orders.html" class="dropdown-item d-flex align-items-center">
+                                            <i class="isax isax-document me-2"></i>Purchase Order
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="add-quotation.html" class="dropdown-item d-flex align-items-center">
+                                            <i class="isax isax-document-download me-2"></i>Quotation
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="add-delivery-challan.html" class="dropdown-item d-flex align-items-center">
+                                            <i class="isax isax-document-forward me-2"></i>Delivery Challan
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Breadcrumb -->
+                            <nav aria-label="breadcrumb">
+                                <ol class="breadcrumb breadcrumb-divide mb-0">
+                                    <li class="breadcrumb-item d-flex align-items-center"><a href="index.html"><i class="isax isax-home-2 me-1"></i>Home</a></li>
+                                    <li class="breadcrumb-item" aria-current="page">Super Admin</li>
+                                    <li class="breadcrumb-item active" aria-current="page">Packages</li>
+                                </ol>
+                            </nav>
+
+                        </div>
+
+                        <div class="d-flex align-items-center">
+
+                            <!-- Search -->
+                            <div class="input-icon-end position-relative me-2">
+                                <input type="text" class="form-control" placeholder="Search">
+                                <span class="input-icon-addon">
+									<i class="isax isax-search-normal"></i>
+								</span>
+                            </div>
+                            <!-- /Search -->
+
+                            <!-- Language Dropdown -->
+                            <div class="nav-item dropdown has-arrow flag-nav me-2">
+                                <a class="btn btn-menubar" data-bs-toggle="dropdown" href="javascript:void(0);" role="button">
+                                    <img src="assets/img/flags/us.svg" alt="Language" class="img-fluid">
+                                </a>
+                                <ul class="dropdown-menu p-2">
+
+                                    <!-- item-->
+                                    <li>
+                                        <a href="javascript:void(0);" class="dropdown-item">
+                                            <img src="assets/img/flags/us.svg" alt="flag" class="me-2">English
+                                        </a>
+                                    </li>
+
+                                    <!-- item-->
+                                    <li>
+                                        <a href="javascript:void(0);" class="dropdown-item">
+                                            <img src="assets/img/flags/de.svg" alt="flag" class="me-2">German
+                                        </a>
+                                    </li>
+
+                                    <!-- item-->
+                                    <li>
+                                        <a href="javascript:void(0);" class="dropdown-item">
+                                            <img src="assets/img/flags/fr.svg" alt="flag" class="me-2">French
+                                        </a>
+                                    </li>
+
+                                    <!-- item-->
+                                    <li>
+                                        <a href="javascript:void(0);" class="dropdown-item">
+                                            <img src="assets/img/flags/ae.svg" alt="flag" class="me-2">Arabic
+                                        </a>
+                                    </li>
+
+                                </ul>
+                            </div>
+
+                            <!-- Notification -->
+                            <div class="notification_item me-2">
+                                <a href="#" class="btn btn-menubar position-relative" id="notification_popup" data-bs-toggle="dropdown" data-bs-auto-close="outside">
+                                    <i class="isax isax-notification-bing5"></i>
+                                    <span class="position-absolute badge bg-success border border-white"></span>
+                                </a>
+                                <div class="dropdown-menu p-0 dropdown-menu-end dropdown-menu-lg" style="min-height: 300px;">
+
+                                    <div class="p-2 border-bottom">
+                                        <div class="row align-items-center">
+                                            <div class="col">
+                                                <h6 class="m-0 fs-16 fw-semibold"> Notifications</h6>
+                                            </div>
+                                            <div class="col-auto">
+                                                <div class="dropdown">
+                                                    <a href="#" class="dropdown-toggle drop-arrow-none link-dark" data-bs-toggle="dropdown" data-bs-offset="0,15" aria-expanded="false">
+                                                        <i class="isax isax-setting-2 fs-16 text-body align-middle"></i>
+                                                    </a>
+                                                    <div class="dropdown-menu dropdown-menu-end">
+                                                        <!-- item-->
+                                                        <a href="javascript:void(0);" class="dropdown-item"><i class="ti ti-bell-check me-1"></i>Mark as Read</a>
+                                                        <!-- item-->
+                                                        <a href="javascript:void(0);" class="dropdown-item"><i class="ti ti-trash me-1"></i>Delete All</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Notification Dropdown -->
+                                    <div class="notification-body position-relative z-2 rounded-0" data-simplebar>
+
+                                        <!-- Item-->
+                                        <div class="dropdown-item notification-item py-2 text-wrap border-bottom" id="notification-1">
+                                            <div class="d-flex">
+                                                <div class="me-2 position-relative flex-shrink-0">
+                                                    <img src="assets/img/profiles/avatar-05.jpg" class="avatar-md rounded-circle" alt="User Img">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <p class="mb-0 fw-semibold text-dark">John Smith</p>
+                                                    <p class="mb-1 text-wrap fs-14">
+                                                        A <span class="fw-semibold">new sale</span> has been recorded.
+                                                    </p>
+                                                    <div class="d-flex justify-content-between align-items-center">
+                                                        <span class="fs-12"><i class="isax isax-clock me-1"></i>4 min ago</span>
+                                                        <div class="notification-action d-flex align-items-center float-end gap-2">
+                                                            <a href="javascript:void(0);" class="notification-read rounded-circle bg-info" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+                                                            <button class="btn rounded-circle text-danger p-0" data-dismissible="#notification-1">
+                                                                <i class="isax isax-close-circle fs-12"></i>
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Item-->
+                                        <div class="dropdown-item notification-item py-2 text-wrap border-bottom" id="notification-2">
+                                            <div class="d-flex">
+                                                <div class="flex-shrink-0">
+                                                    <div class="avatar-sm me-2">
+                                                        <span class="avatar-title bg-soft-info text-info fs-18 rounded-circle">
+															  D
+														 </span>
+                                                    </div>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <p class="mb-0 fw-semibold text-dark">Donoghue Susan</p>
+                                                    <p class="mb-0 text-wrap fs-14">
+                                                        Switched to a lower-tier package
+                                                    </p>
+                                                    <div class="d-flex justify-content-between align-items-center">
+                                                        <span class="fs-12"><i class="isax isax-clock me-1"></i>4 min ago</span>
+                                                        <div class="notification-action d-flex align-items-center float-end gap-2">
+                                                            <a href="javascript:void(0);" class="notification-read rounded-circle bg-info" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+                                                            <button class="btn rounded-circle text-danger p-0" data-dismissible="#notification-2">
+                                                                <i class="isax isax-close-circle fs-12"></i>
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Item-->
+                                        <div class="dropdown-item notification-item py-2 text-wrap border-bottom" id="notification-3">
+                                            <div class="d-flex">
+                                                <div class="me-2 position-relative flex-shrink-0">
+                                                    <img src="assets/img/profiles/avatar-03.jpg" class="avatar-md rounded-circle" alt="User Img">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <p class="mb-0 fw-semibold text-dark">Robert Fox </p>
+                                                    <p class="mb-1 text-wrap fs-14">
+                                                        Completed payment for <span class="fw-semibold">#INV00025</span>
+                                                    </p>
+                                                    <div class="d-flex justify-content-between align-items-center">
+                                                        <span class="fs-12"><i class="isax isax-clock me-1"></i>4 min ago</span>
+                                                        <div class="notification-action d-flex align-items-center float-end gap-2">
+                                                            <a href="javascript:void(0);" class="notification-read rounded-circle bg-info" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+                                                            <button class="btn rounded-circle text-danger p-0" data-dismissible="#notification-3">
+                                                                <i class="isax isax-close-circle fs-12"></i>
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Item-->
+                                        <div class="dropdown-item notification-item py-2 text-wrap border-bottom" id="notification-4">
+                                            <div class="d-flex">
+                                                <div class="flex-shrink-0">
+                                                    <div class="avatar-sm me-2">
+                                                        <span class="avatar-title bg-soft-warning text-warning fs-18 rounded-circle">
+															<i class="isax isax-message"></i>
+														</span>
+                                                    </div>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <p class="mb-0 text-wrap fs-14">You have received <span class="fw-semibold">20</span> new messages in the conversation</p>
+                                                    <div class="d-flex justify-content-between align-items-center">
+                                                        <span class="fs-12"><i class="isax isax-clock me-1"></i>3 min ago</span>
+                                                        <div class="notification-action d-flex align-items-center float-end gap-2">
+                                                            <a href="javascript:void(0);" class="notification-read rounded-circle bg-info" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+                                                            <button class="btn rounded-circle text-danger p-0" data-dismissible="#notification-4">
+                                                                <i class="isax isax-close-circle fs-12"></i>
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Item-->
+                                        <div class="dropdown-item notification-item py-2 text-wrap border-bottom" id="notification-5">
+                                            <div class="d-flex">
+                                                <div class="me-2 position-relative flex-shrink-0">
+                                                    <img src="assets/img/profiles/avatar-17.jpg" class="avatar-md rounded-circle" alt="User Img">
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <p class="mb-0 fw-semibold text-dark">Charlotte Brown</p>
+                                                    <p class="mb-1 text-wrap fs-14">
+                                                        New invoice generated <span class="fw-semibold"> #INV00028</span>
+                                                    </p>
+                                                    <div class="mb-1">
+                                                        <a class="badge bg-success p-2 py-1 me-1" href="#">Approve</a>
+                                                        <a class="badge bg-danger p-2 py-1" href="#">Deny</a>
+                                                    </div>
+                                                    <div class="d-flex justify-content-between align-items-center">
+                                                        <span class="fs-12"><i class="isax isax-clock me-1"></i>45 min ago</span>
+                                                        <div class="notification-action d-flex align-items-center float-end gap-2">
+                                                            <a href="javascript:void(0);" class="notification-read rounded-circle bg-info" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+                                                            <button class="btn rounded-circle text-danger p-0" data-dismissible="#notification-5">
+                                                                <i class="isax isax-close-circle fs-12"></i>
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- View All-->
+                                    <div class="p-2 rounded-bottom border-top text-center">
+                                        <a href="notifications.html" class="text-center fw-medium fs-14 mb-0">
+											View All
+										</a>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Light/Dark Mode Button -->
+                            <div class="me-2 theme-item">
+                                <a href="javascript:void(0);" id="dark-mode-toggle" class="theme-toggle btn btn-menubar">
+                                    <i class="isax isax-moon"></i>
+                                </a>
+                                <a href="javascript:void(0);" id="light-mode-toggle" class="theme-toggle btn btn-menubar">
+                                    <i class="isax isax-sun-1"></i>
+                                </a>
+                            </div>
+
+                            <!-- User Dropdown -->
+                            <div class="dropdown profile-dropdown">
+                                <a href="javascript:void(0);" class="dropdown-toggle d-flex align-items-center" data-bs-toggle="dropdown" data-bs-auto-close="outside">
+                                    <span class="avatar online">
+										<img src="assets/img/profiles/avatar-01.jpg" alt="Img" class="img-fluid rounded-circle">
+									</span>
+                                </a>
+                                <div class="dropdown-menu p-2">
+                                    <div class="d-flex align-items-center bg-light rounded-1 p-2 mb-2">
+                                        <span class="avatar avatar-lg me-2">
+											<img src="assets/img/profiles/avatar-01.jpg" alt="img" class="rounded-circle" >
+										</span>
+                                        <div>
+                                            <h6 class="fs-14 fw-medium mb-1">Jafna Cremson</h6>
+                                            <p class="fs-13">Administrator</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Item-->
+                                    <a class="dropdown-item d-flex align-items-center" href="account-settings.html">
+                                        <i class="isax isax-profile-circle me-2"></i>Profile Settings
+                                    </a>
+
+                                    <!-- Item-->
+                                    <a class="dropdown-item d-flex align-items-center" href="inventory-report.html">
+                                        <i class="isax isax-document-text me-2"></i>Reports
+                                    </a>
+
+                                    <!-- Item-->
+                                    <div class="form-check form-switch form-check-reverse d-flex align-items-center justify-content-between dropdown-item mb-0">
+                                        <label class="form-check-label" for="notify"><i class="isax isax-notification me-2"></i>Notifications</label>
+                                        <input class="form-check-input" type="checkbox" role="switch" id="notify">
+                                    </div>
+
+                                    <hr class="dropdown-divider my-2">
+
+                                    <!-- Item-->
+                                    <a class="dropdown-item logout d-flex align-items-center" href="login.html">
+                                        <i class="isax isax-logout me-2"></i>Sign Out
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu -->
+                <div class="dropdown mobile-user-menu profile-dropdown">
+                    <a href="javascript:void(0);" class="dropdown-toggle d-flex align-items-center" data-bs-toggle="dropdown" data-bs-auto-close="outside">
+                        <span class="avatar avatar-md online">
+							<img src="assets/img/profiles/avatar-01.jpg" alt="Img" class="img-fluid rounded-circle">
+						</span>
+                    </a>
+                    <div class="dropdown-menu p-2 mt-0">
+                        <a class="dropdown-item d-flex align-items-center" href="profile.html">
+                            <i class="isax isax-profile-circle me-2"></i>Profile Settings
+                        </a>
+                        <a class="dropdown-item d-flex align-items-center" href="reports.html">
+                            <i class="isax isax-document-text me-2"></i>Reports
+                        </a>
+                        <a class="dropdown-item d-flex align-items-center" href="account-settings.html">
+                            <i class="isax isax-setting me-2"></i>Settings
+                        </a>
+                        <a class="dropdown-item logout d-flex align-items-center" href="login.html">
+                            <i class="isax isax-logout me-2"></i>Signout
+                        </a>
+                    </div>
+                </div>
+                <!-- /Mobile Menu -->
+
+            </div>
+        </div>
+        <!-- End Topbar  -->
+
+        <!-- Start Sidenav Menu -->
+        <div class="two-col-sidebar" id="two-col-sidebar">
+            <div class="twocol-mini">
+
+                <!-- Add -->
+                <div class="dropdown">
+                    <a class="btn btn-primary bg-gradient btn-sm btn-icon rounded-circle d-flex align-items-center justify-content-center" data-bs-toggle="dropdown" href="javascript:void(0);" role="button" data-bs-display="static" data-bs-reference="parent">
+                        <i class="isax isax-add"></i>
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-start">
+                        <li>
+                            <a href="add-invoice.html" class="dropdown-item d-flex align-items-center">
+                                <i class="isax isax-document-text-1 me-2"></i>Invoice
+                            </a>
+                        </li>
+                        <li>
+                            <a href="expenses.html" class="dropdown-item d-flex align-items-center">
+                                <i class="isax isax-money-send me-2"></i>Expense
+                            </a>
+                        </li>
+                        <li>
+                            <a href="add-credit-note.html" class="dropdown-item d-flex align-items-center">
+                                <i class="isax isax-money-add me-2"></i>Credit Notes
+                            </a>
+                        </li>
+                        <li>
+                            <a href="add-debit-note.html" class="dropdown-item d-flex align-items-center">
+                                <i class="isax isax-money-recive me-2"></i>Debit Notes
+                            </a>
+                        </li>
+                        <li>
+                            <a href="add-purchase-order.html" class="dropdown-item d-flex align-items-center">
+                                <i class="isax isax-document me-2"></i>Purchase Order
+                            </a>
+                        </li>
+                        <li>
+                            <a href="add-quotation.html" class="dropdown-item d-flex align-items-center">
+                                <i class="isax isax-document-download me-2"></i>Quotation
+                            </a>
+                        </li>
+                        <li>
+                            <a href="add-delivery-challan.html" class="dropdown-item d-flex align-items-center">
+                                <i class="isax isax-document-forward me-2"></i>Delivery Challan
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- /Add -->
+
+                <ul class="menu-list">
+                    <li>
+                        <a href="account-settings.html" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-title="Settings"><i class="isax isax-setting-25"></i></a>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0);" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-title="Documentation"><i class="isax isax-document-normal4"></i></a>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0);" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-title="Changelog"><i class="isax isax-cloud-change5"></i></a>
+                    </li>
+                    <li>
+                        <a href="login.html"><i class="isax isax-login-15"></i></a>
+                    </li>
+                </ul>
+            </div>
+            <div class="sidebar" id="sidebar-two">
+
+                <!-- Start Logo -->
+                <div class="sidebar-logo">
+                    <a href="index.html" class="logo logo-normal">
+                        <img src="assets/img/logo.svg" alt="Logo">
+                    </a>
+                    <a href="index.html" class="logo-small">
+                        <img src="assets/img/logo-small.svg" alt="Logo">
+                    </a>
+                    <a href="index.html" class="dark-logo">
+                        <img src="assets/img/logo-white.svg" alt="Logo">
+                    </a>
+                    <a href="index.html" class="dark-small">
+                        <img src="assets/img/logo-small-white.svg" alt="Logo">
+                    </a>
+
+                    <!-- Sidebar Hover Menu Toggle Button -->
+                    <a id="toggle_btn" href="javascript:void(0);">
+                        <i class="isax isax-menu-1"></i>
+                    </a>
+                </div>
+                <!-- End Logo -->
+
+                <!-- Search -->
+                <div class="sidebar-search">
+                    <div class="input-icon-end position-relative">
+                        <input type="text" class="form-control" placeholder="Search">
+                        <span class="input-icon-addon">
+							<i class="isax isax-search-normal"></i>
+						</span>
+                    </div>
+                </div>
+                <!-- /Search -->
+
+                <!--- Sidenav Menu -->
+                <div class="sidebar-inner" data-simplebar>
+                    <div id="sidebar-menu" class="sidebar-menu">
+                        <ul>
+                            <li>
+                                <ul>
+                                    <li>
+                                        <a href="super-admin-dashboard.html">
+                                            <i class="isax isax-home-25 text-dark"></i><span>Dashboard</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="companies.html">
+                                            <i class="isax isax-buildings-25 text-dark"></i><span>Companies</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="subscriptions.html">
+                                            <i class="isax isax-receipt-text5 text-dark"></i><span>Subscriptions</span>
+                                        </a>
+                                    </li>
+                                    <li class="active">
+                                        <a href="packages.html">
+                                            <i class="isax isax-layer5 text-dark"></i><span>Packages</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="domain.html">
+                                            <i class="isax isax-global5 text-dark"></i><span>Domain</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="purchase-transaction.html">
+                                            <i class="isax isax-document-text5 text-dark"></i><span>Purchase Transaction</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <div class="sidebar-footer">
+                            <div class="trial-item bg-white text-center border">
+                                <div class="bg-light p-3 text-center">
+                                    <img src="assets/img/icons/upgrade.svg" alt="img">
+                                </div>
+                                <div class="p-2">
+                                    <h6 class="fs-14 fw-semibold mb-1">Upgrade to More</h6>
+                                    <p class="fs-13 mb-2">Subscribe to get more with Premium Features</p>
+                                    <a href="plans-billings.html" class="btn btn-sm btn-primary w-100 d-flex align-items-center justify-content-center"><i class="isax isax-crown5 me-1"></i>Upgrade</a>
+                                </div>
+                                <a href="javascript:void(0);" class="close-icon"><i class="fa-solid fa-x"></i></a>
+                            </div>
+                            <ul class="menu-list">
+                                <li>
+                                    <a href="account-settings.html" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Settings"><i class="isax isax-setting-25"></i></a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Documentation"><i class="isax isax-document-normal4"></i></a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Changelog"><i class="isax isax-cloud-change5"></i></a>
+                                </li>
+                                <li>
+                                    <a href="login.html" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Login"><i class="isax isax-login-15"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Sidenav Menu -->
+
+        <!-- ========================
+			Start Page Content
+		========================= -->
+
+        <div class="page-wrapper">
+
+            <!-- Start Content -->
+            <div class="content content-two">
+
+                <!-- Page Header -->
+                <div class="d-flex d-block align-items-center justify-content-between flex-wrap gap-3 mb-3">
+                    <div>
+                        <h6>Packages</h6>
+                    </div>
+                    <div class="d-flex my-xl-auto right-content align-items-center flex-wrap gap-2">
+                        <div class="me-2">
+                            <div class="d-flex align-items-center">
+                                <a href="packages.html" class="btn btn-icon btn-sm active border rounded bg-primary text-white me-1"><i class="isax isax-menu-1"></i></a>
+                                <a href="packages-grid.html" class="btn btn-icon border rounded btn-sm"><i class="isax isax-grid-2"></i></a>
+                            </div>
+                        </div>
+                        <div class="dropdown">
+                            <a href="javascript:void(0);" class="btn btn-outline-white d-inline-flex align-items-center" data-bs-toggle="dropdown">
+                                <i class="isax isax-export-1 me-1"></i>Export
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#">Download as PDF</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">Download as Excel</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <a href="javascript:void(0);" class="btn btn-primary d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#add_plans"><i class="isax isax-add-circle5 me-1"></i>New Plan</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Page Header -->
+
+                <!-- start row -->
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 d-flex">
+                        <div class="card flex-fill">
+                            <div class="card-body d-flex align-items-center justify-content-between">
+                                <div class="d-flex align-items-center overflow-hidden">
+                                    <div>
+                                        <p class="fs-14 mb-1 text-truncate">Total Plans</p>
+                                        <h4 class="fs-16 fw-semibold">08</h4>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="avatar avatar-lg bg-warning flex-shrink-0">
+										<i class="isax isax-box5 fs-32"></i>
+									</span>
+                                </div>
+                            </div><!-- end card body -->
+                        </div><!-- end card -->
+                    </div><!-- end col -->
+
+                    <div class="col-lg-3 col-md-6 d-flex">
+                        <div class="card flex-fill">
+                            <div class="card-body d-flex align-items-center justify-content-between">
+                                <div class="d-flex align-items-center overflow-hidden">
+                                    <div>
+                                        <p class="fs-14 mb-1 text-truncate">Active Plans</p>
+                                        <h4 class="fs-16 fw-semibold">07</h4>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="avatar avatar-lg bg-success flex-shrink-0">
+										<i class="isax isax-box-tick5 fs-32"></i>
+									</span>
+                                </div>
+                            </div><!-- end card body -->
+                        </div><!-- end card -->
+                    </div><!-- end col -->
+
+                    <div class="col-lg-3 col-md-6 d-flex">
+                        <div class="card flex-fill">
+                            <div class="card-body d-flex align-items-center justify-content-between">
+                                <div class="d-flex align-items-center overflow-hidden">
+                                    <div>
+                                        <p class="fs-14 mb-1 text-truncate">Inactive Plans</p>
+                                        <h4 class="fs-16 fw-semibold">0</h4>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="avatar avatar-lg bg-danger flex-shrink-0">
+										<i class="isax isax-box-remove5 fs-32"></i>
+									</span>
+                                </div>
+                            </div><!-- end card body -->
+                        </div><!-- end card -->
+                    </div><!-- end col -->
+
+                    <div class="col-lg-3 col-md-6 d-flex">
+                        <div class="card flex-fill">
+                            <div class="card-body d-flex align-items-center justify-content-between">
+                                <div class="d-flex align-items-center overflow-hidden">
+                                    <div>
+                                        <p class="fs-14 mb-1 text-truncate">No Of Plan Types</p>
+                                        <h4 class="fs-16 fw-semibold">04</h4>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="avatar avatar-lg bg-info flex-shrink-0">
+										<i class="isax isax-box-25 fs-32"></i>
+									</span>
+                                </div>
+                            </div><!-- end card body -->
+                        </div><!-- end card -->
+                    </div><!-- end col -->
+                </div>
+                <!-- end row -->
+
+                <!-- Start Table Search -->
+                <div class="mb-3">
+                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+                        <div class="d-flex align-items-center flex-wrap gap-2">
+                            <div class="table-search d-flex align-items-center mb-0">
+                                <div class="search-input">
+                                    <a href="javascript:void(0);" class="btn-searchset"><i class="isax isax-search-normal fs-12"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center flex-wrap gap-2">
+                            <div class="dropdown">
+                                <a href="javascript:void(0);" class="dropdown-toggle btn btn-outline-white d-inline-flex align-items-center fw-medium" data-bs-toggle="dropdown">
+                                    <i class="isax isax-sort me-1"></i>Sort By : <span class="fw-normal ms-1">Latest</span>
+                                </a>
+                                <ul class="dropdown-menu  dropdown-menu-end">
+                                    <li>
+                                        <a href="javascript:void(0);" class="dropdown-item">Latest</a>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0);" class="dropdown-item">Oldest</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Table Search -->
+
+                <!-- Start Table List -->
+                <div class="table-responsive no-pagination">
+                    <table class="table table-nowrap datatable">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>Plan</th>
+                                <th>Plan Type</th>
+                                <th>Total Subscribers</th>
+                                <th>Amount</th>
+                                <th>Created On</th>
+                                <th>Status</th>
+                                <th class="no-sort"></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <a href="javascript:void(0);" class="text-dark">
+                                        Basic
+                                    </a>
+                                </td>
+                                <td>
+                                    Monthly
+                                </td>
+                                <td>56</td>
+                                <td>$50</td>
+                                <td>22 Feb 2025</td>
+                                <td>
+                                    <span class="badge badge-soft-success d-inline-flex align-items-center">Active
+                                        <i class="isax isax-tick-circle ms-1"></i>
+                                    </span>
+                                </td>
+                                <td class="action-item">
+                                    <a href="javascript:void(0);" data-bs-toggle="dropdown">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#edit_plans"><i class="isax isax-edit me-2"></i>Edit</a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#delete_modal"><i class="isax isax-trash me-2"></i>Delete</a>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href="javascript:void(0);" class="text-dark">
+                                        Advance
+                                    </a>
+                                </td>
+                                <td>
+                                    Monthly
+                                </td>
+                                <td>99</td>
+                                <td>$200</td>
+                                <td>07 Feb 2025</td>
+                                <td>
+                                    <span class="badge badge-soft-success d-inline-flex align-items-center">Active
+                                        <i class="isax isax-tick-circle ms-1"></i>
+                                    </span>
+                                </td>
+                                <td class="action-item">
+                                    <a href="javascript:void(0);" data-bs-toggle="dropdown">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#edit_plans"><i class="isax isax-edit me-2"></i>Edit</a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#delete_modal"><i class="isax isax-trash me-2"></i>Delete</a>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href="javascript:void(0);" class="text-dark">
+                                        Premium
+                                    </a>
+                                </td>
+                                <td>
+                                    Monthly
+                                </td>
+                                <td>58</td>
+                                <td>$300</td>
+                                <td>30 Jan 2025</td>
+                                <td>
+                                    <span class="badge badge-soft-success d-inline-flex align-items-center">Active
+                                        <i class="isax isax-tick-circle ms-1"></i>
+                                    </span>
+                                </td>
+                                <td class="action-item">
+                                    <a href="javascript:void(0);" data-bs-toggle="dropdown">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#edit_plans"><i class="isax isax-edit me-2"></i>Edit</a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#delete_modal"><i class="isax isax-trash me-2"></i>Delete</a>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href="javascript:void(0);" class="text-dark">
+                                        Enterprise
+                                    </a>
+                                </td>
+                                <td>
+                                    Monthly
+                                </td>
+                                <td>67</td>
+                                <td>$400</td>
+                                <td>17 Jan 2025</td>
+                                <td>
+                                    <span class="badge badge-soft-success d-inline-flex align-items-center">Active
+                                        <i class="isax isax-tick-circle ms-1"></i>
+                                    </span>
+                                </td>
+                                <td class="action-item">
+                                    <a href="javascript:void(0);" data-bs-toggle="dropdown">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#edit_plans"><i class="isax isax-edit me-2"></i>Edit</a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#delete_modal"><i class="isax isax-trash me-2"></i>Delete</a>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href="javascript:void(0);" class="text-dark">
+                                        Basic
+                                    </a>
+                                </td>
+                                <td>
+                                    Yearly
+                                </td>
+                                <td>78</td>
+                                <td>$600</td>
+                                <td>04 Jan 2025</td>
+                                <td>
+                                    <span class="badge badge-soft-success d-inline-flex align-items-center">Active
+                                        <i class="isax isax-tick-circle ms-1"></i>
+                                    </span>
+                                </td>
+                                <td class="action-item">
+                                    <a href="javascript:void(0);" data-bs-toggle="dropdown">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#edit_plans"><i class="isax isax-edit me-2"></i>Edit</a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#delete_modal"><i class="isax isax-trash me-2"></i>Delete</a>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href="javascript:void(0);" class="text-dark">
+                                        Advance
+                                    </a>
+                                </td>
+                                <td>
+                                    Yearly
+                                </td>
+                                <td>52</td>
+                                <td>$2400</td>
+                                <td>09 Dec 2024</td>
+                                <td>
+                                    <span class="badge badge-soft-success d-inline-flex align-items-center">Active
+                                        <i class="isax isax-tick-circle ms-1"></i>
+                                    </span>
+                                </td>
+                                <td class="action-item">
+                                    <a href="javascript:void(0);" data-bs-toggle="dropdown">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#edit_plans"><i class="isax isax-edit me-2"></i>Edit</a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#delete_modal"><i class="isax isax-trash me-2"></i>Delete</a>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href="javascript:void(0);" class="text-dark">
+                                        Premium
+                                    </a>
+                                </td>
+                                <td>
+                                    Yearly
+                                </td>
+                                <td>60</td>
+                                <td>$3600</td>
+                                <td>02 Dec 2024</td>
+                                <td>
+                                    <span class="badge badge-soft-success d-inline-flex align-items-center">Active
+                                        <i class="isax isax-tick-circle ms-1"></i>
+                                    </span>
+                                </td>
+                                <td class="action-item">
+                                    <a href="javascript:void(0);" data-bs-toggle="dropdown">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#edit_plans"><i class="isax isax-edit me-2"></i>Edit</a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#delete_modal"><i class="isax isax-trash me-2"></i>Delete</a>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href="javascript:void(0);" class="text-dark">
+                                        Enterprise
+                                    </a>
+                                </td>
+                                <td>
+                                    Yearly
+                                </td>
+                                <td>45</td>
+                                <td>$4800</td>
+                                <td>07 Aug 2024</td>
+                                <td>
+                                    <span class="badge badge-soft-success d-inline-flex align-items-center">Active
+                                        <i class="isax isax-tick-circle ms-1"></i>
+                                    </span>
+                                </td>
+                                <td class="action-item">
+                                    <a href="javascript:void(0);" data-bs-toggle="dropdown">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#edit_plans"><i class="isax isax-edit me-2"></i>Edit</a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0);" class="dropdown-item d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#delete_modal"><i class="isax isax-trash me-2"></i>Delete</a>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- End Table List -->
+
+            </div>
+            <!-- End Content -->
+
+            <!-- Start Footer-->
+            <div class="footer d-sm-flex align-items-center justify-content-between bg-white py-2 px-4">
+                <p class="text-dark mb-0">&copy; 2025 <a href="javascript:void(0);" class="link-primary">Kanakku</a>, All Rights Reserved</p>
+                <p class="text-dark">Version : 1.3.8</p>
+            </div>
+            <!-- End Footer-->
+
+        </div>
+        <!-- ========================
+			End Page Content
+		========================= -->
+
+        <!-- Start Filter -->
+        <div class="offcanvas offcanvas-offset offcanvas-end" tabindex="-1" id="customcanvas">
+            <div class="offcanvas-header d-block pb-0">
+                <div class="border-bottom d-flex align-items-center justify-content-between pb-3">
+                    <h6 class="offcanvas-title">Filter</h6>
+                    <button type="button" class="btn-close btn-close-modal custom-btn-close" data-bs-dismiss="offcanvas" aria-label="Close"><i class="fa-solid fa-x"></i></button>
+                </div>
+            </div>
+            <div class="offcanvas-body pt-3">
+                <form action="#">
+                    <div class="mb-3">
+                        <label class="form-label">Companies</label>
+                        <div class="dropdown">
+                            <a href="javascript:void(0);" class="dropdown-toggle btn btn-lg bg-light  d-flex align-items-center justify-content-start fs-13 fw-normal border" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="true">
+								Select
+							</a>
+                            <div class="dropdown-menu shadow-lg w-100 dropdown-info">
+                                <div class="mb-3">
+                                    <div class="input-icon-start position-relative">
+                                        <span class="input-icon-addon fs-12">
+											<i class="isax isax-search-normal"></i>
+										</span>
+                                        <input type="text" class="form-control form-control-sm" placeholder="Search">
+                                    </div>
+                                </div>
+                                <ul class="mb-3">
+                                    <li class="d-flex align-items-center justify-content-between mb-3">
+                                        <label class="d-inline-flex align-items-center text-gray-9">
+                                            <input class="form-check-input m-0 me-2" type="checkbox"> Select All
+                                        </label>
+                                        <a href="javascript:void(0);" class="link-danger fw-medium text-decoration-underline">Reset</a>
+                                    </li>
+                                    <li>
+                                        <label class="dropdown-item px-2 d-flex align-items-center text-dark">
+                                            <input class="form-check-input m-0 me-2" type="checkbox">
+                                            <span class="avatar avatar-sm rounded-circle me-2"><img src="assets/img/icons/company-01.svg" class="flex-shrink-0 rounded-circle" alt="img"></span>Trend Hive
+                                        </label>
+                                    </li>
+                                    <li>
+                                        <label class="dropdown-item px-2 d-flex align-items-center text-dark">
+                                            <input class="form-check-input m-0 me-2" type="checkbox">
+                                            <span class="avatar avatar-sm rounded-circle me-2"><img src="assets/img/icons/company-02.svg" class="flex-shrink-0 rounded-circle" alt="img"></span>Quick Cart
+                                        </label>
+                                    </li>
+                                    <li>
+                                        <label class="dropdown-item px-2 d-flex align-items-center text-dark">
+                                            <input class="form-check-input m-0 me-2" type="checkbox">
+                                            <span class="avatar avatar-sm rounded-circle me-2"><img src="assets/img/icons/company-03.svg" class="flex-shrink-0 rounded-circle" alt="img"></span>Tech Bazaar
+                                        </label>
+                                    </li>
+                                    <li>
+                                        <label class="dropdown-item px-2 d-flex align-items-center text-dark">
+                                            <input class="form-check-input m-0 me-2" type="checkbox">
+                                            <span class="avatar avatar-sm rounded-circle me-2"><img src="assets/img/icons/company-04.svg" class="flex-shrink-0 rounded-circle" alt="img"></span>Harvest Basket
+                                        </label>
+                                    </li>
+                                </ul>
+                                <div class="row g-2">
+                                    <div class="col-6">
+                                        <a href="#" class="btn btn-outline-white w-100 close-filter">Cancel</a>
+                                    </div>
+                                    <div class="col-6">
+                                        <a href="#" class="btn btn-primary w-100">Select</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label id="dateRangePicker" class="form-label">Date Range</label>
+                        <div class="input-group position-relative">
+                            <input type="text" class="form-control date-range bookingrange rounded-end">
+                            <span class="input-icon-addon fs-16 text-gray-9">
+								<i class="isax isax-calendar-2"></i>
+							</span>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Status</label>
+                        <div class="dropdown">
+                            <a href="javascript:void(0);" class="dropdown-toggle btn btn-lg bg-light  d-flex align-items-center justify-content-start fs-13 fw-normal border" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="true">
+								Select
+							</a>
+                            <div class="dropdown-menu shadow-lg w-100 dropdown-info">
+                                <ul class="mb-3">
+                                    <li>
+                                        <label class="dropdown-item px-2 d-flex align-items-center text-dark">
+                                            <input class="form-check-input m-0 me-2" type="checkbox">
+                                            <i class="fa-solid fa-circle fs-6 text-success me-1"></i>Approved
+                                        </label>
+                                    </li>
+                                    <li>
+                                        <label class="dropdown-item px-2 d-flex align-items-center text-dark">
+                                            <input class="form-check-input m-0 me-2" type="checkbox">
+                                            <i class="fa-solid fa-circle fs-6 text-warning me-1"></i>Pending
+                                        </label>
+                                    </li>
+                                    <li>
+                                        <label class="dropdown-item px-2 d-flex align-items-center text-dark">
+                                            <input class="form-check-input m-0 me-2" type="checkbox">
+                                            <i class="fa-solid fa-circle fs-6 text-danger me-1"></i>Rejected
+                                        </label>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="offcanvas-footer">
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <a href="#" class="btn btn-outline-white w-100">Reset</a>
+                            </div>
+                            <div class="col-6">
+                                <button data-bs-dismiss="offcanvas" class="btn btn-primary w-100" id="filter-submit">Submit</button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <!-- End Filter -->
+
+        <!-- Start Add Plan -->
+        <div class="modal fade" id="add_plans">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title">Add New Plan</h4>
+                        <button type="button" class="btn-close btn-close-modal custom-btn-close" data-bs-dismiss="modal" aria-label="Close">
+                            <i class="fa fa-x"></i>
+                        </button>
+                    </div>
+                    <form action="packages.html">
+                        <div class="modal-body pb-0">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="mb-3">
+                                        <span class="text-gray-9 fw-bold mb-2 d-flex">Image</span>
+                                        <div class="d-flex align-items-center">
+                                            <div class="avatar avatar-xxl border border-dashed bg-light me-3 flex-shrink-0">
+                                                <i class="isax isax-image text-primary fs-24"></i>
+                                            </div>
+                                            <div class="d-inline-flex flex-column align-items-start">
+                                                <div class="drag-upload-btn btn btn-sm btn-primary position-relative mb-2">
+                                                    <i class="isax isax-image me-1"></i>Upload Image
+                                                    <input type="file" class="form-control image-sign" multiple="">
+                                                </div>
+                                                <span class="text-gray-9">JPG or PNG format, not exceeding 5MB.</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Plan Name<span class="text-danger"> *</span></label>
+                                        <select class="select">
+                                            <option>Select</option>
+                                            <option>Advanced</option>
+                                            <option>Basic</option>
+                                            <option>Enterprise</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Plan Type<span class="text-danger"> *</span></label>
+                                        <select class="select">
+                                            <option>Select</option>
+                                            <option>Monthly</option>
+                                            <option>Yearly</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Plan Position<span class="text-danger"> *</span></label>
+                                        <select class="select">
+                                            <option>Select</option>
+                                            <option>1</option>
+                                            <option>2</option>
+                                            <option>3</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Plan Currency<span class="text-danger"> *</span></label>
+                                        <select class="select">
+                                            <option>Select</option>
+                                            <option>USD</option>
+                                            <option>EURO</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <div class="d-flex justify-content-between">
+                                            <label class="form-label">Plan Currency<span class="text-danger"> *</span></label>
+                                            <span class="text-primary"><i class="fa-solid fa-circle-exclamation me-2"></i>Set 0 for free</span>
+                                        </div>
+                                        <select class="select">
+                                            <option>Select</option>
+                                            <option>Fixed</option>
+                                            <option>Percentage</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Discount Type<span class="text-danger"> *</span></label>
+                                        <div class="pass-group">
+                                            <select class="select">
+                                                <option>Select</option>
+                                                <option>Fixed</option>
+                                                <option>Percentage</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Discount<span class="text-danger"> *</span></label>
+                                        <div class="pass-group">
+                                            <input type="text" class="form-control">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="mb-3">
+                                        <label class="form-label">Limitations Invoices</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="mb-3">
+                                        <label class="form-label">Max Customers</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="mb-3">
+                                        <label class="form-label">Product</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="mb-3">
+                                        <label class="form-label">Supplier</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-lg-12">
+                                    <div class="d-flex align-items-center justify-content-between mb-3">
+                                        <h6>Plan Modules</h6>
+                                        <div class="form-check d-flex align-items-center">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox" id="select-all"> Select All
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Employees
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Invoices
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Reports
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Contacts
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Clients
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Estimates
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Goals
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Deals
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Projects
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Payments
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Assets
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Leads
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Tickets
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Taxes
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Activities
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Pipelines
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <div class="form-check form-switch me-2">
+                                                <input class="form-check-input me-2" type="checkbox" role="switch">
+                                            </div>
+                                            <label class="form-check-label mt-0 me-2 text-dark fw-semibold fs-16">
+                                                Access Trial
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row align-items-center gx-3">
+                                    <div class="col-md-4">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <div class="flex-fill">
+                                                <label class="form-label">Trial Days</label>
+                                                <input type="text" class="form-control">
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <div class="d-block align-items-center ms-3">
+                                            <label class="form-check-label mt-0 me-2 text-dark">
+                                                Is Recommended
+                                            </label>
+                                            <div class="form-check form-switch me-2">
+                                                <input class="form-check-input me-2" type="checkbox" role="switch">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-5">
+                                        <div class="mb-3 ">
+                                            <label class="form-label">Status<span class="text-danger"> *</span></label>
+                                            <select class="select">
+                                                <option>Select</option>
+                                                <option>Active</option>
+                                                <option>Inactive</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="mb-3">
+                                        <label class="form-label">Description</label>
+                                        <textarea class="form-control"></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-light me-2" data-bs-dismiss="modal">Cancel</button>
+                            <button type="submit" class="btn btn-primary">Add Plan</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- End Add Plan -->
+
+        <!-- Start Edit Plan -->
+        <div class="modal fade" id="edit_plans">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title">Edit Plan</h4>
+                        <button type="button" class="btn-close btn-close-modal custom-btn-close" data-bs-dismiss="modal" aria-label="Close">
+                            <i class="fa-solid fa-x"></i>
+                        </button>
+                    </div>
+                    <form action="packages.html">
+                        <div class="modal-body pb-0">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="mb-3">
+                                        <span class="text-gray-9 fw-bold mb-2 d-flex">Image</span>
+                                        <div class="d-flex align-items-center">
+                                            <div class="avatar avatar-xxl border border-dashed bg-light me-3 flex-shrink-0">
+                                                <i class="isax isax-image text-primary fs-24"></i>
+                                            </div>
+                                            <div class="d-inline-flex flex-column align-items-start">
+                                                <div class="drag-upload-btn btn btn-sm btn-primary position-relative mb-2">
+                                                    <i class="isax isax-image me-1"></i>Upload Image
+                                                    <input type="file" class="form-control image-sign" multiple="">
+                                                </div>
+                                                <span class="text-gray-9">JPG or PNG format, not exceeding 5MB.</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Plan Name<span class="text-danger"> *</span></label>
+                                        <select class="select">
+                                            <option>Select</option>
+                                            <option>Advanced</option>
+                                            <option>Basic</option>
+                                            <option>Enterprise</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Plan Type<span class="text-danger"> *</span></label>
+                                        <select class="select">
+                                            <option>Select</option>
+                                            <option>Monthly</option>
+                                            <option>Yearly</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Plan Position<span class="text-danger"> *</span></label>
+                                        <select class="select">
+                                            <option>Select</option>
+                                            <option>1</option>
+                                            <option>2</option>
+                                            <option>3</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Plan Currency<span class="text-danger"> *</span></label>
+                                        <select class="select">
+                                            <option>Select</option>
+                                            <option>USD</option>
+                                            <option>EURO</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <div class="d-flex justify-content-between">
+                                            <label class="form-label">Plan Currency<span class="text-danger"> *</span></label>
+                                            <span class="text-primary"><i class="fa-solid fa-circle-exclamation me-2"></i>Set 0 for free</span>
+                                        </div>
+                                        <select class="select">
+                                            <option>Select</option>
+                                            <option>Fixed</option>
+                                            <option>Percentage</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Discount Type<span class="text-danger"> *</span></label>
+                                        <div class="pass-group">
+                                            <select class="select">
+                                                <option>Select</option>
+                                                <option>Fixed</option>
+                                                <option>Percentage</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="mb-3 ">
+                                        <label class="form-label">Discount<span class="text-danger"> *</span></label>
+                                        <div class="pass-group">
+                                            <input type="text" class="form-control">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="mb-3">
+                                        <label class="form-label">Limitations Invoices</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="mb-3">
+                                        <label class="form-label">Max Customers</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="mb-3">
+                                        <label class="form-label">Product</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="mb-3">
+                                        <label class="form-label">Supplier</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-lg-12">
+                                    <div class="d-flex align-items-center justify-content-between mb-3">
+                                        <h6>Plan Modules</h6>
+                                        <div class="form-check d-flex align-items-center">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox" id="select-all2"> Select All
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Employees
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Invoices
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Reports
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Contacts
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Clients
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Estimates
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Goals
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Deals
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Projects
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Payments
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Assets
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Leads
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Tickets
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Taxes
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Activities
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-sm-6">
+                                        <div class="form-check form-check-md d-flex align-items-center mb-3">
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                <input class="form-check-input" type="checkbox"> Pipelines
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <div class="form-check form-switch me-2">
+                                                <input class="form-check-input me-2" type="checkbox" role="switch">
+                                            </div>
+                                            <label class="form-check-label mt-0 text-dark fw-semibold fs-16">
+                                                Access Trial
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row align-items-center gx-3">
+                                    <div class="col-md-9">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <div class="flex-fill">
+                                                <label class="form-label">Trial Days</label>
+                                                <input type="text" class="form-control">
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <div class="d-flex align-items-start flex-column ms-2">
+                                            <div class="form-check form-switch mb-1">
+                                                <input class="form-check-input me-2" type="checkbox" role="switch">
+                                            </div>
+                                            <label class="form-check-label mt-0 text-dark fw-medium">
+                                                Is Recommended
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="mb-3">
+                                        <label class="form-label">Description</label>
+                                        <textarea class="form-control"></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="mb-3">
+                                        <label class="form-label">Account Url</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-light me-2" data-bs-dismiss="modal">Cancel</button>
+                            <button type="submit" class="btn btn-primary">Save Changes</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- End Edit Plan -->
+
+        <!-- Start Delete Modal  -->
+        <div class="modal fade" id="delete_modal">
+            <div class="modal-dialog modal-dialog-centered modal-sm">
+                <div class="modal-content">
+                    <div class="modal-body text-center">
+                        <div class="mb-3">
+                            <img src="assets/img/icons/delete.svg" alt="img">
+                        </div>
+                        <h6 class="mb-1">Delete Purchase Package</h6>
+                        <p class="mb-3">Are you sure, you want to delete purchase Package?</p>
+                        <div class="d-flex justify-content-center">
+                            <a href="javascript:void(0);" class="btn btn-outline-white me-3" data-bs-dismiss="modal">Cancel</a>
+                            <a href="packages.html" class="btn btn-primary">Yes, Delete</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Delete Modal  -->
+
+    </div>
+    <!-- End Wrapper -->
+
+    <!-- jQuery -->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+
+    <!-- Simplebar JS -->
+    <script src="assets/plugins/simplebar/simplebar.min.js"></script>
+
+    <!-- Bootstrap Core JS -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script> 
+
+    <!-- Select2 JS -->
+    <script src="assets/plugins/select2/js/select2.min.js"></script>
+
+    <!-- Daterangepikcer JS -->
+    <script src="assets/js/moment.min.js"></script>
+    <script src="assets/plugins/daterangepicker/daterangepicker.js"></script>
+
+    <!-- Datatable JS -->
+    <script src="assets/js/jquery.dataTables.min.js"></script>
+    <script src="assets/js/dataTables.bootstrap5.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+
+
+</body>
+
+</html>
